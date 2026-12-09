@@ -1,1 +1,1 @@
-# Avantis-Scene-Cue-Generator-AppleScript-
+# Avantis-Scene-Cue-Generator-AppleScript
